@@ -1,0 +1,9 @@
+asset,ticker,source,unit,currency,frequency,price_type,notes
+Gold,GC=F,Yahoo Finance,price per troy oz,USD,daily,futures close,Futures can jump when contracts roll over
+Silver,SI=F,Yahoo Finance,price per troy oz,USD,daily,futures close,Futures can jump when contracts roll over
+SP500,^GSPC,Yahoo Finance,index points,USD,daily,price index,Excludes dividends
+Bitcoin,BTC-USD,Yahoo Finance,price per coin,USD,daily,close,Trades 7 days a week; history starts 2014
+Nasdaq100,^NDX,Yahoo Finance,index points,USD,daily,price index,Technology heavy
+Treasury_1-3Y_ETF,SHY,Yahoo Finance,price per share,USD,daily,adjusted close,Adj Close includes interest payments
+Treasury_7-10Y_ETF,IEF,Yahoo Finance,price per share,USD,daily,adjusted close,Adj Close includes interest payments
+Treasury_20Y+_ETF,TLT,Yahoo Finance,price per share,USD,daily,adjusted close,Adj Close includes interest payments

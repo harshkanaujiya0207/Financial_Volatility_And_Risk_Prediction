@@ -1,0 +1,7 @@
+2026-11-05 09:11:01,122 INFO Prices: duplicate rows removed: 0 rows
+2026-11-05 09:11:01,125 INFO Prices: rows with missing close removed: 0 rows
+2026-11-05 09:11:01,125 INFO Prices: rows with zero or negative close removed: 0 rows
+2026-11-05 09:11:01,128 INFO Prices: zero volume changed to blank: 6660 rows
+2026-11-05 09:11:01,151 INFO Prices: daily moves over 20 percent flagged (kept): 6 rows
+2026-11-05 09:11:01,160 INFO Yields: duplicate rows removed: 0 rows
+2026-11-05 09:11:01,163 INFO Yields: blank (holiday) rows removed: 3034 rows

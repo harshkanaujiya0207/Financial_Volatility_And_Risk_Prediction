@@ -1,0 +1,8 @@
+rule,rows_affected
+Prices: duplicate rows removed,0
+Prices: rows with missing close removed,0
+Prices: rows with zero or negative close removed,0
+Prices: zero volume changed to blank,6660
+Prices: daily moves over 20 percent flagged (kept),6
+Yields: duplicate rows removed,0
+Yields: blank (holiday) rows removed,3034

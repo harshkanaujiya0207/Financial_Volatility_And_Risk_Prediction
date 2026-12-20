@@ -1,0 +1,16 @@
+run_at,check,level,result,failing_rows
+2026-11-05 09:17,"Prices: no blanks in date, asset, close, adj_close",ERROR,PASS,0
+2026-11-05 09:17,Prices: one row per date and asset,ERROR,PASS,0
+2026-11-05 09:17,Prices: close and adj_close above 0,ERROR,PASS,0
+2026-11-05 09:17,Prices: no dates in the future,ERROR,PASS,0
+2026-11-05 09:17,Prices: latest date within 5 days of today,ERROR,PASS,0
+2026-11-05 09:17,Prices: high is not below low,WARNING,FAIL,1
+2026-11-05 09:17,Prices: close within high and low (0.1 percent tolerance),WARNING,FAIL,533
+2026-11-05 09:17,Prices: no gap longer than 10 days,WARNING,FAIL,1
+2026-11-05 09:17,Prices: daily move above 30 percent (review list),WARNING,FAIL,2
+2026-11-05 09:17,Yields: no blanks,ERROR,PASS,0
+2026-11-05 09:17,Yields: one row per date and series,ERROR,PASS,0
+2026-11-05 09:17,Yields: values between 0 and 20 percent,ERROR,PASS,0
+2026-11-05 09:17,Yields: latest date within 7 days of today,ERROR,PASS,0
+2026-11-05 09:17,Yields: no gap longer than 10 days,WARNING,PASS,0
+2026-11-05 09:17,Row counts: cleaned rows at least 99.5 percent of downloaded rows,ERROR,PASS,0

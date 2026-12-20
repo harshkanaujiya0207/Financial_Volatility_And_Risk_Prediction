@@ -1,0 +1,14 @@
+asset,ticker,source,downloaded_at,first_date,last_date,rows,file
+Gold,GC=F,Yahoo Finance,2026-11-04 22:35,2000-08-30,2026-11-04,6571,data/raw/Gold_raw.csv
+Silver,SI=F,Yahoo Finance,2026-11-04 22:35,2000-08-30,2026-11-04,6572,data/raw/Silver_raw.csv
+SP500,^GSPC,Yahoo Finance,2026-11-04 22:35,1927-12-30,2026-11-04,24829,data/raw/SP500_raw.csv
+Bitcoin,BTC-USD,Yahoo Finance,2026-11-04 22:35,2014-09-17,2026-11-04,4432,data/raw/Bitcoin_raw.csv
+Nasdaq100,^NDX,Yahoo Finance,2026-11-04 22:35,1985-10-01,2026-11-04,10354,data/raw/Nasdaq100_raw.csv
+Treasury_1-3Y_ETF,SHY,Yahoo Finance,2026-11-04 22:35,2002-07-30,2026-11-04,6107,data/raw/Treasury_1-3Y_ETF_raw.csv
+Treasury_7-10Y_ETF,IEF,Yahoo Finance,2026-11-04 22:35,2002-07-30,2026-11-04,6107,data/raw/Treasury_7-10Y_ETF_raw.csv
+Treasury_20Y+_ETF,TLT,Yahoo Finance,2026-11-04 22:35,2002-07-30,2026-11-04,6107,data/raw/Treasury_20Y+_ETF_raw.csv
+Yield_3M,DGS3MO,FRED,2026-11-05 08:56,1981-09-01,2026-11-03,11293,data/raw/Yield_3M_raw.csv
+Yield_2Y,DGS2,FRED,2026-11-05 08:56,1976-06-01,2026-11-03,12603,data/raw/Yield_2Y_raw.csv
+Yield_5Y,DGS5,FRED,2026-11-05 08:56,1962-01-02,2026-11-03,16195,data/raw/Yield_5Y_raw.csv
+Yield_10Y,DGS10,FRED,2026-11-05 08:56,1962-01-02,2026-11-03,16195,data/raw/Yield_10Y_raw.csv
+Yield_30Y,DGS30,FRED,2026-11-05 08:56,1977-02-15,2026-11-03,12425,data/raw/Yield_30Y_raw.csv
