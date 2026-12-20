@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📈 Financial Volatility & Risk Prediction
+# 📈 Financial Volatility And Risk Prediction
 
 **Can we predict how volatile gold, silver, stocks, Bitcoin and bonds will be next week? A data pipeline, SQL warehouse, machine-learning model and Power BI dashboard covering 6 asset classes and 12 years of daily data.**
 
