@@ -281,24 +281,6 @@ financial_instrument_volatility_prediction/
 └── README.md
 ```
 
-## How to run
-
-1. Install the packages: `pip install -r requirements.txt`
-2. Create a PostgreSQL database with three schemas: `raw`, `staging` and `analytics`.
-3. Copy `.env.example` to `.env` and fill in `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT` and `DB_NAME`. Never commit `.env`.
-4. From the project root, run the scripts in order:
-   ```bash
-   python src/extract_yahoo.py
-   python src/extract_fred.py
-   python src/ingest.py
-   python src/clean.py
-   python src/validate.py
-   python src/load.py
-   python src/run_views.py
-   python src/features.py
-   ```
-5. Open the notebooks in `notebooks/`. `02_modeling.ipynb` only needs `data/processed/features.csv`, so it runs without the database once `features.py` has created that file.
-
 ## Limitations
 
 - Results come from a single chronological hold-out period, so the ranking of models may change in other periods.
