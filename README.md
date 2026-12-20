@@ -244,12 +244,6 @@ For **2026-11-05 to 2026-11-11**, Gold, Silver and Bitcoin were forecast **below
 | S&P 500 | 11.9% | 7.1% to 19.8% | 12.5% |
 | Treasury 7-10Y ETF | 5.1% | 3.0% to 7.1% | 4.8% |
 
-**Figure 9.** Forecast volatility with its likely range, compared with each asset's one-year average.
-
-![Volatility forecast](<docs\figures\01_rebased_growth.png>)
-
-**Action:** read the forecast as a relative risk level against each asset's normal, and give the widest margins to Bitcoin and Silver.
-
 ---
 
 ## Priority recommendations
@@ -284,9 +278,6 @@ financial_instrument_volatility_prediction/
 │   ├── schema.sql
 │   └── views.sql
 ├── src/              # extraction, cleaning, loading and feature scripts
-├── .env.example
-├── .gitignore
-├── requirements.txt
 └── README.md
 ```
 
